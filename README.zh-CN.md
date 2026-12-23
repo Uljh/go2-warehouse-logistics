@@ -8,7 +8,9 @@
 
 [![双狗仓库配送](docs/media/dual_delivery/poster.jpg)](https://uljh.github.io/go2-warehouse-logistics/docs/media/showreel_1x.mp4)
 
-**[观看 52 秒演示短片](https://uljh.github.io/go2-warehouse-logistics/docs/media/showreel_1x.mp4)**，由三个 Demo 的原速仿真片段剪辑而成。
+**[观看 52 秒演示短片](https://uljh.github.io/go2-warehouse-logistics/docs/media/showreel_1x.mp4)**，由三个 Demo 的原速仿真（`1x` 仿真时间）片段剪辑而成。
+
+> **录屏帧率说明**：为控制仓库体积，演示视频均采用 **5 FPS 抽帧录制**，而底层仿真实际以 **200 Hz 物理步 / 50 Hz PPO 步态控制**运行。由于 Go2 负重 5.221 kg Z1 机械臂时采用高频小步幅（约 2.5–3 Hz）小跑，5 FPS 低帧率采样会产生频闪混叠，导致回放中腿部摆动看起来偏轻微（并非滑动或无步态）。
 
 ## Demo
 

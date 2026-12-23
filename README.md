@@ -8,7 +8,9 @@ We've built a **Go2 + Z1 mobile manipulation system in Isaac Sim**, connecting p
 
 [![Go2 warehouse delivery](docs/media/dual_delivery/poster.jpg)](https://uljh.github.io/go2-warehouse-logistics/docs/media/showreel_1x.mp4)
 
-**[Watch the 52-second showreel](https://uljh.github.io/go2-warehouse-logistics/docs/media/showreel_1x.mp4)** — original-speed simulation clips from all three demos.
+**[Watch the 52-second showreel](https://uljh.github.io/go2-warehouse-logistics/docs/media/showreel_1x.mp4)** — original-speed (`1x` simulation time) clips from all three demos.
+
+> **Recording note:** Demo videos are captured at **5 FPS** (`video_recording.py`) to keep repository size lightweight, while the underlying simulation runs at **200 Hz physics / 50 Hz PPO gait control**. Because Go2 walks with a high-frequency (~2.5–3 Hz) short-stride trot under the 5.221 kg Z1 arm payload, 5 FPS temporal aliasing can make leg swings look subtle ("sliding") in video playback.
 
 ## Demos
 
